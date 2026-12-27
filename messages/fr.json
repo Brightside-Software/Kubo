@@ -6,7 +6,7 @@
         "discord": "Continuer avec Discord"
     },
     "app": {
-        "hello": "Salut {name}",
+        "hello": "Bonjour {name}",
         "projects": "Tes projets",
         "empty": "Aucun projet pour l’instant.",
         "name": "Nom",
