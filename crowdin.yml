@@ -1,5 +1,5 @@
-project_id_env: 967231
-api_token_env: c773a83b7144c3b2184962403d18092ebc9373384172e9dddae1087beef20a2c82cdd75cc0ad154c
+project_id_env: CROWDIN_PROJECT_ID
+api_token_env: CROWDIN_PERSONAL_TOKEN
 preserve_hierarchy: true
 files:
   - source: /messages/en.json

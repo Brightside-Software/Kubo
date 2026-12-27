@@ -1,2 +1,6 @@
-import { redirect } from "next/navigation";
-export default function Home() { redirect("/dashboard"); }
+import { Screen } from "@/components/screen";
+import { PUBLIC_LINKS } from "@/lib/links";
+
+export default function Page() {
+  return <Screen name="V11" links={PUBLIC_LINKS} />;
+}

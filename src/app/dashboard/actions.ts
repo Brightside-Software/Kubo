@@ -5,9 +5,9 @@ import { requireUser } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { freeSlug } from "@/lib/slug";
 
-export async function createProject(data: FormData) {
+export async function createProject(value: string) {
   const user = await requireUser();
-  const name = String(data.get("name") ?? "").trim().slice(0, 60);
+  const name = String(value).trim().slice(0, 60);
   if (!name) return;
   for (let attempt = 0; attempt < 3; attempt++) {
     try {
